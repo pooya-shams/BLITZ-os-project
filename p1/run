@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+kpl $1
+asm $1.s
+lddd $1.o Runtime.o System.o -o $1
+blitz -g $1
+
